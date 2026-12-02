@@ -26,9 +26,9 @@ The analysis compared daily active calorie expenditure between Gym Days and Non-
 
 ### RQ2 — Travel and Physical Activity
 
-**Do non-gym days during extended travel periods have higher daily activity levels than ordinary non-gym days?**
+**Do non-gym days during long travel periods have higher daily activity levels than ordinary non-gym days?**
 
-The analysis compared Non-Gym Days during three selected extended travel periods with other Non-Gym Days:
+The analysis compared Non-Gym Days during three selected long travel periods with other Non-Gym Days:
 
 - **4–17 December 2024:** France and London.
 - **6–22 April 2025:** Italy.
@@ -84,7 +84,7 @@ The four research questions revealed several findings about the relationship bet
 | Research Question | Key Findings |
 |---|---|
 | **RQ1 — Gym Attendance** | Gym Days recorded approximately **41.0% higher mean daily active calorie expenditure** than Non-Gym Days. However, **21.43% of Non-Gym Days** exceeded the Gym Day median. |
-| **RQ2 — Extended Travel** | Non-Gym Days during the selected extended travel periods recorded **22.5% higher mean daily active calorie expenditure** than other Non-Gym Days. |
+| **RQ2 — long Travel** | Non-Gym Days during the selected long travel periods recorded **22.5% higher mean daily active calorie expenditure** than other Non-Gym Days. |
 | **RQ3 — Life Stages** | Canada recorded the highest mean daily active calorie expenditure (**814.29 kcal**), while Taiwan recorded the lowest (**430.73 kcal**), despite having the highest strength-training frequency (**84.14%**). |
 | **RQ4 — Dissertation Periods** | Mean daily active calorie expenditure decreased by **9.46%** during the Intensive Dissertation period, while differences in recorded strength-training frequency and duration were relatively modest. |
 
