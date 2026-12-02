@@ -1,6 +1,6 @@
 # Beyond the Gym: A SQL-Based Analysis of Personal Physical Activity Across Different Life Stages
 
-> **Project Proposal Version 4 - 13/11/2026**
+> **Project Proposal Version 5 - 02/12/2026**
 
 | Project detail | Description |
 |---|---|
@@ -12,15 +12,15 @@
 
 ## 1. Project Background and Motivation
 
-Fitness has long been an important part of my lifestyle, particularly strength training, which I have consistently incorporated into my daily routine. However, during 2024 and 2025, I occasionally felt guilty when travelling or other commitments prevented me from attending the gym. At the time, I strongly associated regular gym attendance with maintaining my physique and staying physically active.
+Beyond the Gym is my personal data analytics portfolio that uses SQL to investigate my daily activity levels across different life stages in Canada, Taiwan, and Scotland.
 
-This personal experience led me to question an assumption I had rarely examined: **How much does gym attendance actually contribute to my daily active calorie expenditure, and could my activity levels remain relatively high even on days without a recorded gym session?** Rather than relying solely on personal expectations, I wanted to examine whether my recorded physical activity patterns supported these assumptions.
+The data used in this project was exported from the Apple Health application, covering the period from 6 September 2024 to 27 October 2026. The project explores the relationships between daily active calorie expenditure and several factors, including strength training, travelling, different life stages, and dissertation periods.
 
-This project builds upon my previous statistical portfolio, which investigated the relationship between gym attendance and daily calorie expenditure using 15 daily observations and R for statistical analysis. The current project significantly expands that investigation by using approximately two years of Apple Health data collected through my Apple Watch.
+Fitness has always been an important part of my lifestyle. I maintained a high training frequency, approximately five to seven times per week, to keep myself in good shape. However, I noticed some negative signs of my training habit. Mentally, I felt guilty whenever I skipped a gym session; physically, I regularly got a cold after an intense training period. This happened multiple times, especially during my MSc program.
 
-The dataset spans three distinct periods of my life in Canada, Taiwan, and Scotland, during which my employment, academic responsibilities, travel experiences, and daily routines varied considerably. These changing circumstances provide an opportunity to explore how gym attendance and other aspects of everyday life are associated with daily physical activity.
+This background motivated me to think: in terms of maintaining muscle, how much does my high-volume training habit contribute to my average calorie expenditure? To address this, I designed four research questions to transfer the numerical data into my activity level analysis across three distinct life stages: Canada, Taiwan, and Scotland. 
 
-Using SQL as the primary analytical tool, *Beyond the Gym* aims to investigate whether my perceptions of physical activity align with the patterns observed in my personal data. The purpose is not to diminish the broader benefits of regular exercise, but to develop a more evidence-based understanding of how physical activity extends beyond structured gym sessions.
+This portfolio was made mainly using SQLite, and it is also my first independent SQL project. GitHub Copilot and ChatGPT were used solely as learning tools for syntax and concept understanding.
 
 ## 2. Research Questions
 For this project, I propose the following 4 research questions:
@@ -34,16 +34,16 @@ The analysis will investigate:
 
 - Differences in mean and median daily active calories.
 - Variation in activity levels between the two groups (gym and non-gym).
-- Whether some non-gym days exceed typical gym-day activity levels.
+- Whether some non-gym days have higher activity levels than gym days.
 
 **Hypothesis:** Gym days are associated with higher average daily active calorie expenditure than non-gym days.
 
-Gym Days will be identified using Apple Health's Traditional Strength Training records as an indicator of gym attendance rather than independently verified gym visits.
+Gym Days will be identified using Apple Health's Traditional Strength Training records as an indicator of gym attendance.
 **Note: I signed up for the gym in Canada approximately on the 28th of September, 2024, so the records after on will be used for analysis.**
 
 ### RQ2 — Travel and Physical Activity
 
-**Do non-gym days during extended travel periods have higher daily activity levels than ordinary non-gym days?**
+**Do non-gym days during long travel periods have higher daily activity levels than ordinary non-gym days?**
 
 Three travel periods will be considered:
 
@@ -51,7 +51,8 @@ Three travel periods will be considered:
 - **6–22 April 2025:** Italy.
 - **25 September–8 October 2026:** London and other travel with family.
 
-The analysis will compare daily active calorie expenditure between Non-Gym Days during the three selected extended travel periods and other Non-Gym Days.
+The analysis will compare daily active calorie expenditure between Non-Gym Days during the three selected travel periods and other Non-Gym Days.
+During my MSc program, I solely had day trips to Edinburgh, Glasgow, where are relatively close to Stirling (the city I lived to pursue my MSc). These trips were excluded in RQ2.
 
 ### RQ3 — Physical Activity Across Different Life Stages
 
@@ -66,11 +67,9 @@ The three principal life stages are:
 The analysis examines physical activity patterns across the three life stages through four main objectives:
 
 1. Comparing mean and median daily active calorie expenditure.
-2. Comparing the percentage of recorded days containing Traditional Strength Training activity.
-3. Comparing mean and median strength-training duration per training day.
+2. Comparing the percentage of recorded days containing **Traditional Strength Training activity**.
+3. Comparing mean and median strength-training **duration** per training day.
 4. Examining monthly variations in daily active calorie expenditure, strength-training frequency, and mean training duration.
-
-These comparisons are descriptive and are interpreted as differences between life stages rather than effects caused by different countries or individual lifestyle factors.
 
 ### RQ4 — Dissertation and Physical Activity
 
@@ -83,7 +82,7 @@ This research question examines changes in physical activity during two stages o
 | Early Dissertation Period | 2026-05-01 | 2026-06-29 | 60 |
 | Intensive Dissertation Period | 2026-06-30 | 2026-08-28 | 60 |
 
-The period boundaries were informed by documented academic milestones. A substantial methodological revision took place on 30 June 2026, marking the beginning of a more intensive phase of dissertation work. Further significant feedback on the written dissertation was received on 12 August 2026, followed by the formal submission on 28 August 2026.
+I set the period boundaries based on my personal dissertation experience. On 30 June 2026, I received substantial feedback related to my modelling framework, followed by further feedback on my written report in August. During the intensive dissertation period, I devoted more time and energy to addressing this feedback and refining my dissertation.
 
 The analysis will investigate four aspects of physical activity:
 
@@ -91,8 +90,6 @@ The analysis will investigate four aspects of physical activity:
 2. **Workout Duration:** Comparing mean and median strength-training duration per recorded training day.
 3. **Workout-specific Active Calories:** Examining differences in active calorie expenditure recorded during strength-training workouts.
 4. **Daily Active Calories:** Comparing overall daily active calorie expenditure between the two periods.
-
-The analysis aims to determine whether changes in recorded strength-training behaviour were accompanied by differences in overall daily activity. The findings will be interpreted descriptively, without assuming that academic workload or perceived stress directly caused the observed changes.
 
 ## 3. Available Data
 
