@@ -1,8 +1,8 @@
 # RQ2: Long Travel vs Non-Travel Periods — Daily Active Calorie Expenditure on Non-Gym Days
 
-**Version:** 3  
-**Author:** Peter Jiang (Yuxin Jiang)  
-**Last Updated:** 13/11/2026  
+**Version:** 4  
+**Author:** Peter Jiang  
+**Last Updated:** 02/12/2026  
 
 ---
 
@@ -10,9 +10,9 @@
 
 **Do non-gym days during long travel periods have higher daily activity levels than ordinary non-gym days?**
 
-This analysis investigates the relationship between long travel periods and daily active calorie expenditure using personal Apple Health data. The primary hypothesis is that Non-Gym Days occurring during long travel periods are associated with higher daily active calorie expenditure than Non-Gym Days outside those periods. Unlike RQ1, which compared Gym Days and Non-Gym Days, RQ2 focuses exclusively on days without recorded Traditional Strength Training activity.
+This analysis investigates the relationship between long travel periods and daily active calorie expenditure. The primary hypothesis is that Non-Gym Days during long travel periods are associated with higher daily active calorie expenditure than Non-Gym Days outside those periods. Unlike RQ1, which compared Gym Days and Non-Gym Days, RQ2 focuses exclusively on days without recorded Traditional Strength Training activity.
 
-The analysis focuses on three aspects:
+Objectives:
 
 1. Identifying Non-Gym Days within predefined long travel periods.
 2. Comparing mean and median daily active calorie expenditure between travel and non-travel groups.
