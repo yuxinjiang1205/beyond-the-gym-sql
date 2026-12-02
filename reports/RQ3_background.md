@@ -1,12 +1,8 @@
 # RQ3 — Physical Activity Across Different Life Stages: Contextual Background
 
-**Version:** 2  
-**Author:** Peter Jiang (Yuxin Jiang)  
-**Last Updated:** 13/11/2026  
-
-## 1. Research Question and Purpose
-
-**How did physical activity patterns differ across periods of living in Canada, Taiwan, and Scotland?**
+**Version:** 3  
+**Author:** Peter Jiang    
+**Last Updated:** 02/12/2026  
 
 RQ3 examines daily active calorie expenditure, recorded strength-training frequency, and changes in activity patterns across three periods of my life. These periods differed in employment, academic commitments, transportation, access to fitness facilities, and everyday routines. Documenting those circumstances before analysing the data provides a basis for interpreting the eventual findings without assuming in advance which period was the most active.
 
