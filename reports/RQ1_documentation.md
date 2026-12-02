@@ -1,8 +1,8 @@
 # RQ1: Gym Days vs Non-Gym Days — Daily Active Calorie Expenditure
 
-**Version:** 4   
+**Version:** 5   
 **Author:** Peter Jiang    
-**Last Updated:** 13/11/2026  
+**Last Updated:** 02/12/2026  
 
 ---
 
@@ -10,13 +10,13 @@
 
 **Do gym days have higher average daily active calorie expenditure than non-gym days?**
 
-This analysis investigates the relationship between gym attendance and daily active calorie expenditure using personal Apple Health data. As strength training has been a consistent part of my lifestyle, I wanted to examine how much recorded gym activity contributes to my overall daily activity levels and whether days without gym attendance necessarily involve lower active calorie expenditure. The primary hypothesis is that Gym Days are associated with higher average daily active calorie expenditure than Non-Gym Days.
+This analysis investigates the relationship between gym attendance and daily active calorie expenditure. I wanted to examine how much recorded gym activity contributes to my overall daily activity levels and whether days without gym attendance necessarily involve lower active calorie expenditure. The primary hypothesis is that Gym Days are associated with higher average daily active calorie expenditure than Non-Gym Days.
 
-The analysis addresses three aspects:
+Objectives:
 
 1. Differences in **mean** and **median** daily active calorie expenditure between Gym Days and Non-Gym Days.
 2. Differences in the **variability** of daily active calorie expenditure between the two groups.
-3. The proportion of Non-Gym Days that exceed the median active calorie expenditure recorded on Gym Days.
+3. The percentage of Non-Gym Day observations that exceed the Gym Day median active calorie expenditure.
 
 ---
 
@@ -24,9 +24,9 @@ The analysis addresses three aspects:
 
 ### 2.1 Analysis Period
 
-The analysis covers: **28 September 2024 – 27 October 2026 (inclusive)**
+The analysis period covers: **28 September 2024 – 27 October 2026 (inclusive)**
 
-The starting date was selected because gym membership began approximately on 28 September 2024. Earlier workout records were excluded to maintain consistency with the study's gym-attendance classification.
+The starting date was selected because my gym membership in Canada began on 28 September 2024. Earlier workout records were excluded to maintain consistency with the project's gym-attendance definition.
 
 Within the analysis period:
 
@@ -36,20 +36,11 @@ Within the analysis period:
 | Recorded Daily Activity Observations | 759 |
 | Missing Daily Activity Observations | 1 |
 
-The missing observation occurred on **14 April 2025**. This missing record was identified during the Data Quality Assessment and was not imputed.
+The missing observation occurred on **14 April 2025**, which was identified during the Data Quality Assessment and was not imputed.
 
 ### 2.2 Gym Day Classification
 
-Gym Days were identified using Apple Health workout records classified as: `HKWorkoutActivityTypeTraditionalStrengthTraining`
-
-A **Gym Day** was defined as a recorded calendar date containing at least one Traditional Strength Training workout. Dates without a corresponding strength-training record were classified as **Non-Gym Days**.
-
-The classification was implemented in SQL using:
-
-- `SUBSTR()` to extract calendar dates from workout timestamps.
-- `DISTINCT` to prevent multiple strength-training records on the same date from being counted as separate Gym Days.
-- `LEFT JOIN` to connect distinct gym dates with the daily activity dataset.
-- `CASE WHEN` to assign the Gym Day indicator.
+**Gym Days** were identified using Apple Health workout records classified as: `HKWorkoutActivityTypeTraditionalStrengthTraining`. Accordingly, dates without a corresponding strength-training record were classified as **Non-Gym Days**.
 
 The resulting classification was:
 
@@ -58,19 +49,17 @@ The resulting classification was:
 | 0 | Non-Gym Day |
 | 1 | Gym Day |
 
-The `LEFT JOIN` preserved the available daily activity observations while allowing each recorded date to be classified according to the presence or absence of a Traditional Strength Training record.
-
 ### 2.3 Measurement
 
 The primary variable was: `daily_activity_analysis.activeEnergyBurned`
 
-This variable represents daily active energy expenditure recorded by Apple Health, measured in kilocalories (kcal). The analysis used daily active calories rather than summing individual workout calories, avoiding double-counting energy expenditure already included in the daily activity summary.
+This variable represents daily active energy expenditure, measured in kilocalories (kcal). The analysis used daily active calories rather than summing individual workout calories, avoiding double-counting energy expenditure already included in the daily activity summary.
 
 ---
 
-## 3. Descriptive Statistical Analysis
+## 3. Statistical Analysis
 
-The analysis compared Gym Days and Non-Gym Days using the following descriptive statistics:
+The analysis compared Gym Days and Non-Gym Days using the following statistics:
 
 | Statistic | Purpose |
 |---|---|
@@ -79,24 +68,6 @@ The analysis compared Gym Days and Non-Gym Days using the following descriptive 
 | Sample Variance | Measure squared deviations from the group mean |
 | Sample Standard Deviation (SD) | Measure absolute dispersion around the mean in kcal |
 | Coefficient of Variation (CV) | Compare dispersion relative to each group's mean |
-
-All calculations were performed using SQLite.
-
-### 3.1 Mean and Median
-
-Mean daily active calorie expenditure was calculated using `AVG()`. Median values were calculated using Common Table Expressions (CTEs) and window functions. The analysis used `ROW_NUMBER()` to rank observations within each group and `COUNT() OVER (PARTITION BY gym_day)` to determine the number of observations. The middle observation or observations were identified according to group size, allowing the median calculation to accommodate both odd and even numbers of observations.
-
-### 3.2 Variance and Standard Deviation
-
-Sample variance was calculated from the squared deviations between individual observations and their respective group means. The calculation used **n − 1** as the denominator, consistent with the sample variance convention and the standard deviation calculated by R's `sd()` function. Sample standard deviation was then obtained by applying `SQRT()` to the calculated variance.
-
-### 3.3 Coefficient of Variation
-
-The coefficient of variation was calculated by dividing the sample standard deviation by the group mean and expressing the result as a percentage. This measure was included to compare relative variability between groups with different average daily active calorie expenditure.
-
-### 3.4 High-Activity Non-Gym Days
-
-An additional analysis examined how frequently Non-Gym Days exceeded the median daily active calorie expenditure recorded on Gym Days. The Gym Day median was used as the reference threshold. The analysis calculated the number and percentage of Non-Gym Days exceeding that threshold and reviewed the qualifying dates for potential temporal patterns.
 
 ---
 
