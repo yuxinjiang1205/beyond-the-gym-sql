@@ -1,8 +1,8 @@
 # Beyond the Gym — README
 
-**Version:** 2  
-**Author:** Peter Jiang (Yuxin Jiang)  
-**Last Updated:** 13/11/2026  
+**Version:** 3  
+**Author:** Peter Jiang   
+**Last Updated:** 02/12/2026  
 
 ---
 
@@ -85,8 +85,8 @@ The four research questions revealed several findings about the relationship bet
 |---|---|
 | **RQ1 — Gym Attendance** | Gym Days recorded approximately **41.0% higher mean daily active calorie expenditure** than Non-Gym Days. However, **21.43% of Non-Gym Days** exceeded the Gym Day median. |
 | **RQ2 — long Travel** | Non-Gym Days during the selected long travel periods recorded **22.5% higher mean daily active calorie expenditure** than other Non-Gym Days. |
-| **RQ3 — Life Stages** | Canada recorded the highest mean daily active calorie expenditure (**814.29 kcal**), while Taiwan recorded the lowest (**430.73 kcal**), despite having the highest strength-training frequency (**84.14%**). |
-| **RQ4 — Dissertation Periods** | Mean daily active calorie expenditure decreased by **9.46%** during the Intensive Dissertation period, while differences in recorded strength-training frequency and duration were relatively modest. |
+| **RQ3 — Life Stages** | Canada recorded the highest mean daily active calorie expenditure (**814.29 kcal**), while Taiwan recorded the lowest (**430.73 kcal**), despite having the highest training frequency (**84.14%**). |
+| **RQ4 — Dissertation Periods** | Mean daily active calorie expenditure decreased by **9.46%** during the intensive dissertation period, while differences in recorded strength-training frequency and duration were relatively modest. |
 
 Overall, the findings suggest that although recorded strength training is associated with higher daily active calorie expenditure, gym attendance alone does not fully represent daily physical activity patterns. Activities outside the gym and differences in daily routines should also be considered when interpreting overall activity levels.
 
