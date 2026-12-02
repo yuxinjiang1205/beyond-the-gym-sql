@@ -1,14 +1,14 @@
 # RQ4: Early vs Intensive Dissertation Periods — Strength-Training Behaviour and Daily Physical Activity
 
-**Version:** 1  
-**Author:** Peter Jiang (Yuxin Jiang)  
-**Last Updated:** 13/11/2026  
+**Version:** 2  
+**Author:** Peter Jiang   
+**Last Updated:** 02/12/2026  
 
 ---
 
 ## 1. Research Question and Objectives
 
-**How did strength-training behaviour and daily physical activity level differ between the early and intensive dissertation periods?**
+**How did strength-training behaviour and daily physical activity differ between the early and intensive dissertation periods?**
 
 This analysis examines strength-training behaviour and daily physical activity levels during two stages of my MSc dissertation, covering the period from 1 May to 28 August 2026. The aim is to investigate whether my recorded workout routines and overall daily active calorie expenditure differed between the early and intensive dissertation periods.
 
