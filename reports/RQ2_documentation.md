@@ -1,4 +1,4 @@
-# RQ2: Extended Travel vs Non-Travel Periods — Daily Active Calorie Expenditure on Non-Gym Days
+# RQ2: Long Travel vs Non-Travel Periods — Daily Active Calorie Expenditure on Non-Gym Days
 
 **Version:** 3  
 **Author:** Peter Jiang (Yuxin Jiang)  
@@ -8,13 +8,13 @@
 
 ## 1. Research Question
 
-**Do non-gym days during extended travel periods have higher daily activity levels than ordinary non-gym days?**
+**Do non-gym days during long travel periods have higher daily activity levels than ordinary non-gym days?**
 
-This analysis investigates the relationship between extended travel periods and daily active calorie expenditure using personal Apple Health data. The primary hypothesis is that Non-Gym Days occurring during extended travel periods are associated with higher daily active calorie expenditure than Non-Gym Days outside those periods. Unlike RQ1, which compared Gym Days and Non-Gym Days, RQ2 focuses exclusively on days without recorded Traditional Strength Training activity.
+This analysis investigates the relationship between long travel periods and daily active calorie expenditure using personal Apple Health data. The primary hypothesis is that Non-Gym Days occurring during long travel periods are associated with higher daily active calorie expenditure than Non-Gym Days outside those periods. Unlike RQ1, which compared Gym Days and Non-Gym Days, RQ2 focuses exclusively on days without recorded Traditional Strength Training activity.
 
 The analysis focuses on three aspects:
 
-1. Identifying Non-Gym Days within predefined extended travel periods.
+1. Identifying Non-Gym Days within predefined long travel periods.
 2. Comparing mean and median daily active calorie expenditure between travel and non-travel groups.
 3. Examining how travel-related activities may contribute to differences in daily physical activity.
 
@@ -36,9 +36,9 @@ Within this period:
 
 The missing observation was previously identified during the Data Quality Assessment and was not imputed.
 
-### 2.2 Defining Extended Travel Periods
+### 2.2 Defining long Travel Periods
 
-Three extended travel periods were identified using confirmed personal travel dates.
+Three long travel periods were identified using confirmed personal travel dates.
 
 | Travel Period | Start Date | End Date | Calendar Days |
 |---|---|---|---:|
@@ -51,8 +51,8 @@ Both departure and return dates were included in each travel period. Travel Days
 
 | travel_day | Classification |
 |---|---|
-| 0 | Outside the predefined extended travel periods |
-| 1 | Within a predefined extended travel period |
+| 0 | Outside the predefined long travel periods |
+| 1 | Within a predefined long travel period |
 
 Travel classification was based on the confirmed calendar dates rather than the amount of physical activity recorded on individual days.
 
@@ -191,7 +191,7 @@ Non-Gym Travel Days recorded higher average daily active calorie expenditure tha
 - **440.12 kcal** on Non-Gym Non-Travel Days.
 - **539.31 kcal** on Non-Gym Travel Days.
 
-This represents a difference of approximately **99.18 kcal per day**, with Non-Gym Travel Days recording **22.5% higher mean daily active calorie expenditure**. The result supports the primary research hypothesis that Non-Gym Days during extended travel periods were associated with higher average daily active calorie expenditure.
+This represents a difference of approximately **99.18 kcal per day**, with Non-Gym Travel Days recording **22.5% higher mean daily active calorie expenditure**. The result supports the primary research hypothesis that Non-Gym Days during long travel periods were associated with higher average daily active calorie expenditure.
 
 ### 4.3 Median Comparison
 
@@ -222,7 +222,7 @@ The mean exceeded the median by approximately **46.50 kcal**. This suggests that
 
 ## 5. Discussion
 
-The results support my original hypothesis that Non-Gym Days during extended travel periods are associated with higher daily active calorie expenditure. Both mean and median values were higher during the selected travel periods. The mean difference was approximately **99.18 kcal per day (22.5%)**, while the median difference was approximately **147.47 kcal (37.5%)**.
+The results support my original hypothesis that Non-Gym Days during long travel periods are associated with higher daily active calorie expenditure. Both mean and median values were higher during the selected travel periods. The mean difference was approximately **99.18 kcal per day (22.5%)**, while the median difference was approximately **147.47 kcal (37.5%)**.
 
 One possible explanation is that travelling often involves more walking and sightseeing. From my personal experience, exploring cities, visiting attractions, and moving between destinations required frequent walking. These activities may help explain why daily active calories were higher during the selected travel periods. However, the analysis cannot determine how much each activity contributed to the difference.
 
@@ -236,9 +236,9 @@ Overall, these results suggest that although gym attendance remains an important
 
 ### 6.1 Travel Classification Scope
 
-This analysis focused on three selected extended travel periods rather than all travel-related activities during the study period. Shorter trips and day trips, such as my Liverpool trip in October 2026 and sightseeing activities in Stirling and Edinburgh, were not included in the Travel Day classification.
+This analysis focused on three selected long travel periods rather than all travel-related activities during the study period. Shorter trips and day trips, such as my Liverpool trip in October 2026 and sightseeing activities in Stirling and Edinburgh, were not included in the Travel Day classification.
 
-Therefore, some Non-Gym Non-Travel Days may still have involved travelling or sightseeing. The findings only reflect the differences between the three selected extended travel periods and other days outside these periods. Including shorter trips in future analysis might provide a more complete picture of travel-related activity patterns.
+Therefore, some Non-Gym Non-Travel Days may still have involved travelling or sightseeing. The findings only reflect the differences between the three selected long travel periods and other days outside these periods. Including shorter trips in future analysis might provide a more complete picture of travel-related activity patterns.
 
 ### 6.2 Unequal Group Sizes
 
@@ -247,7 +247,7 @@ The analysis included two groups:
 - **237 Non-Gym Non-Travel Days**
 - **43 Non-Gym Travel Days**
 
-Although the group sizes were different, all available observations were kept for the analysis. The smaller Travel Group also covered only three extended travel periods.
+Although the group sizes were different, all available observations were kept for the analysis. The smaller Travel Group also covered only three long travel periods.
 
 In addition, days within the same trip may have shared similar circumstances, meaning that these observations were not necessarily independent. These limitations should be considered if further statistical analysis is conducted.
 
@@ -267,6 +267,6 @@ Although the analysis showed higher daily active calorie expenditure during the 
 
 ## 7. Conclusion
 
-RQ2 showed that Non-Gym Days during the three selected extended travel periods recorded higher daily active calorie expenditure than other Non-Gym Days. The mean daily active calories were approximately **22.5% higher**, while the median was **37.5% higher**, supporting my original hypothesis.
+RQ2 showed that Non-Gym Days during the three selected long travel periods recorded higher daily active calorie expenditure than other Non-Gym Days. The mean daily active calories were approximately **22.5% higher**, while the median was **37.5% higher**, supporting my original hypothesis.
 
 Although the analysis could not determine which activities contributed to these differences, the results showed that days without recorded strength training could still have relatively high daily active calorie expenditure. Together with RQ1, these findings made me realise that gym attendance alone could not fully reflect my overall daily activity levels.
