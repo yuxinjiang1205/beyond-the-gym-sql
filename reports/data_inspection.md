@@ -1,6 +1,6 @@
 # Data Understanding and Extraction
 
-**Version:** 2
+**Version:** 2  
 **Author:** Peter Jiang  
 **Last Updated:** 02/12/2026
 
