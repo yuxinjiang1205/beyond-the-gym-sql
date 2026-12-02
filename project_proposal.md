@@ -36,9 +36,7 @@ The analysis will examine:
 
 **Hypothesis:** Gym Days are associated with higher average daily active calorie expenditure than Non-Gym Days.
 
-Traditional Strength Training records will be used as an indicator of gym attendance.
-
-The analysis will begin on 28 September 2024, when I approximately began attending the gym in Canada.
+Traditional Strength Training records will be used as an indicator of gym attendance, and the analysis will begin on 28 September 2024, when I approximately began attending the gym in Canada.
 
 ### RQ2 — Travel and Physical Activity
 
@@ -52,9 +50,7 @@ Three travel periods will be examined:
 | 6–22 April 2025 | Italy |
 | 25 September–8 October 2026 | London and other UK destinations |
 
-The analysis will compare mean and median daily active calories between Non-Gym Days within these travel periods and ordinary Non-Gym Days.
-
-Short day trips during my MSc studies will be excluded.
+The analysis will compare mean and median daily active calories between Non-Gym Days within these travel periods and ordinary Non-Gym Days. Short day trips during my MSc studies will be excluded.
 
 ### RQ3 — Physical Activity Across Different Life Stages
 
