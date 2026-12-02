@@ -5,7 +5,7 @@
 | Project detail | Description |
 |---|---|
 | Project Type | Personal Activity Data Analytics Portfolio |
-| Author | Yuxin Jiang (Peter Jiang) |
+| Author | Peter Jiang |
 | Primary Tool | SQL (SQLite / DBeaver) |
 | Data Source | Apple Health |
 | Study Period | 6 September 2024 – 27 October 2026 |
