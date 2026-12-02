@@ -1,5 +1,11 @@
 # Data Quality Assessment
 
+**Version:** 2  
+**Author:** Peter Jiang 
+**Last Updated:** 02/12/2026
+
+---
+
 ## 1. Objective
 
 SQL was used to assess the quality of `workouts_analysis` and `daily_activity_analysis` before conducting further analysis.
