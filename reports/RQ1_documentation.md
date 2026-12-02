@@ -1,7 +1,7 @@
 # RQ1: Gym Days vs Non-Gym Days — Daily Active Calorie Expenditure
 
 **Version:** 4   
-**Author:** Peter Jiang (Yuxin Jiang)   
+**Author:** Peter Jiang    
 **Last Updated:** 13/11/2026  
 
 ---
