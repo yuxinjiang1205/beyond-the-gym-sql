@@ -16,7 +16,7 @@ This document provides background information about my daily routines across the
 | Taiwan | 2025-04-23 | 2025-09-14 | Part-time English teaching and postgraduate preparation |
 | Scotland | 2025-09-15 | 2026-10-27 | MSc study, dissertation work, and relocation |
 
-The periods were defined based on major transitions in my life rather than my physical location on each individual day. Travel periods remained within their respective life stages.
+The periods were defined based on major transitions in my life rather than my physical location. Travel periods remained within their corresponding life stages.
 
 ## 3. Contextual Background
 
