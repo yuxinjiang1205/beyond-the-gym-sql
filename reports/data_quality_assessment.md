@@ -1,7 +1,7 @@
 # Data Quality Assessment
 
 **Version:** 2  
-**Author:** Peter Jiang 
+**Author:** Peter Jiang  
 **Last Updated:** 02/12/2026
 
 ---
