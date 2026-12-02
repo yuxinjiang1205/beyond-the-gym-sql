@@ -76,11 +76,7 @@ The analysis used the same measurement as RQ1: daily active calorie expenditure 
 
 ---
 
-## 3. Descriptive Statistical Analysis
-
-The analysis compared the two Non-Gym groups using:
-
-- **Observation Count:** Number of recor## 3. Overall Statistics
+## 3. Overall Statistics
 
 The analysis compared the number of observations, mean, and median daily active calorie expenditure between the two Non-Gym groups. The same statistical methods established in RQ1 were applied. Mean and median values were rounded to two decimal places for presentation.
 
