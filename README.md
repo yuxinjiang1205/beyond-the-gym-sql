@@ -1,7 +1,7 @@
 # Beyond the Gym — Personal Physical Activity Analytics
 
-**Version:** 4
-**Author:** Peter Jiang
+**Version:** 4  
+**Author:** Peter Jiang  
 **Last Updated:** 12/12/2026  
 
 ---
