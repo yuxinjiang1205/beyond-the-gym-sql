@@ -1,16 +1,18 @@
-# Beyond the Gym — README
+# Beyond the Gym — Personal Physical Activity Analytics
 
-**Version:** 3  
-**Author:** Peter Jiang   
-**Last Updated:** 02/12/2026  
+**Version:** 4
+**Author:** Peter Jiang
+**Last Updated:** 12/12/2026  
 
 ---
 
 ## 1. Project Overview
 
-**Beyond the Gym** is my personal data analytics portfolio that investigates my daily activity levels across different life stages in Canada, Taiwan, and Scotland using SQL.
+**Beyond the Gym** is my personal end-to-end data analytics project that investigates my daily activity patterns across different life stages in Canada, Taiwan, and Scotland using Python, SQL, and Power BI.
 
 The data used in this project was exported from the Apple Health application, covering the period from 6 September 2024 to 27 October 2026. The project explores the relationships between daily active calorie expenditure and several factors, including strength training, travelling, different life stages, and dissertation periods.
+
+**[View the Full Power BI Report (PDF)](power_bi/Beyond_the_Gym_PowerBI_Report.pdf)**
 
 ## 2. Research Questions
 
@@ -67,13 +69,20 @@ Python was used to inspect the original Apple Health XML file and extract releva
 
 SQLite was the main database used throughout this project for data analysis, while DBeaver was used to write and execute SQL queries.
 
+Microsoft Power BI was used to transform the analytical datasets, calculate additional measures, and develop a six-page interactive report covering all four research questions.
+
 ### 3.2 Data Processing and SQL Analysis
 
 During the data inspection stage, Python was used to examine the XML structure and identify relevant attributes. After selecting the required variables, two CSV datasets were extracted and filtered to match the study period before being imported into SQLite.
 
 Before conducting the main analysis, data quality checks were performed to assess missing values, duplicate records, date coverage, and measurement unit consistency.
 
-For RQ1–RQ4, SQL techniques including Common Table Expressions (CTEs), LEFT JOINs, CASE expressions, aggregate functions, and window functions were used to classify observations, compare different groups, and calculate descriptive statistics.
+For RQ1–RQ4, SQL techniques including Common Table Expressions (CTEs), LEFT JOINs, CASE expressions, aggregate functions, 
+and window functions were used to classify observations, compare different groups, and calculate descriptive statistics.
+
+### 3.3 Power BI and Data Visualisation
+
+Power BI, including Power Query and DAX, was used to visualise the SQL analysis results across all four research questions in a six-page interactive report.
 
 ---
 
@@ -101,7 +110,8 @@ The repository is organised into the following folders and files:
 - **[`sql_scripts/`](sql_scripts/)** — Contains SQL scripts for data quality checks and analyses of RQ1–RQ4.
 - **[`reports/`](reports/)** — Contains data inspection, data quality assessment, research documentation, and the [Overall Project Conclusion](reports/project_overall_conclusion.md).
 - **[`project_proposal.md`](project_proposal.md)** — Outlines the research background, objectives, and study design.
+- **[`power_bi/`](power_bi/)** — Contains the final six-page Power BI analytical report in PDF format.
 
 ---
 
-**Data Privacy:** The original Apple Health XML file, extracted CSV datasets, and SQLite database are not included in this repository due to personal data privacy considerations. The SQL scripts and research documentation are provided to demonstrate the analytical process and findings.
+**Data Privacy:** The original Apple Health XML file, extracted CSV datasets, SQLite database, and Power BI source file (.pbix) are not included in this repository due to personal data privacy considerations. The SQL scripts, research documentation, and aggregated Power BI report are provided to demonstrate the analytical process and findings.
