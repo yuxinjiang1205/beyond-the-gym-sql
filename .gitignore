@@ -11,3 +11,10 @@ data/
 
 # Apple Health workout routes
 workout-routes/
+
+# Private Power BI files
+*.pbix
+*.pbit
+
+# Private research notes
+private/
