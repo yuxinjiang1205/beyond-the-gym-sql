@@ -12,7 +12,7 @@
 
 The data used in this project was exported from the Apple Health application, covering the period from 6 September 2024 to 27 October 2026. The project explores the relationships between daily active calorie expenditure and several factors, including strength training, travelling, different life stages, and dissertation periods.
 
-**[View the Full Power BI Report (PDF)](power_bi/Beyond_the_Gym_PowerBI_Report.pdf)**
+**[View the full Power BI report (PDF)](power_bi/Beyond_the_Gym_PowerBI_Report.pdf)**
 
 ## 2. Research Questions
 
